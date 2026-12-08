@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💀</text></svg>" />
+  <meta name="theme-color" content="#c2185b" />
+  <title>Aura Overdose: Bhaago Beta Bhaago</title>
+  <meta name="description" content="Caught aura farming in class. Run from Rizzu Ma'am before she catches you. NALLA! NAKAARA!" />
+  <meta property="og:title" content="Aura Overdose: Bhaago Beta Bhaago 💀" />
+  <meta property="og:description" content="How far can you run from Rizzu Ma'am? NALLA! NAKAARA!" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div id="app"></div>
+  <div id="vignette"></div>
+
+  <!-- HUD -->
+  <div id="hud" class="hidden">
+    <div class="hud-left">
+      <div class="stat"><span id="dist">0</span><small>m</small></div>
+      <div class="stat small">💜 <span id="orbs">0</span></div>
+    </div>
+    <div class="hud-center">
+      <div id="auraLabel">AURA</div>
+      <div class="aura-bar"><div id="auraFill"></div></div>
+      <div id="powers"></div>
+    </div>
+    <div class="hud-right">
+      <button id="muteBtn" class="icon-btn" aria-label="Mute">🔊</button>
+      <button id="pauseBtn" class="icon-btn" aria-label="Pause">⏸</button>
+    </div>
+  </div>
+
+  <div id="shout" class="hidden"></div>
+  <div id="banner" class="hidden"></div>
+  <div id="hint" class="hidden"></div>
+
+  <!-- Start screen -->
+  <div id="menu" class="screen">
+    <div class="card">
+      <h1>AURA<br/>OVERDOSE</h1>
+      <h2>Bhaago Beta Bhaago 🏃💨</h2>
+      <p class="story">You got caught <b>aura farming</b> in class.<br/>Now <b>Rizzu Ma'am</b> is coming for you. Chappal in hand.</p>
+      <button id="playBtn" class="big-btn">BHAAGO!</button>
+      <p class="controls" id="controlsText"></p>
+      <p class="best">Best: <span id="bestMenu">0</span>m</p>
+    </div>
+  </div>
+
+  <!-- Pause -->
+  <div id="pause" class="screen hidden">
+    <div class="card">
+      <h1 class="small">PAUSED</h1>
+      <p>Ma'am is taking chai break ☕</p>
+      <button id="resumeBtn" class="big-btn">RESUME</button>
+    </div>
+  </div>
+
+  <!-- Game over -->
+  <div id="over" class="screen hidden">
+    <div class="card">
+      <h1 class="small">PAKAD LIYA! 💀</h1>
+      <div id="titleEarned"></div>
+      <div class="results">
+        <div><b id="rDist">0</b><small>metres</small></div>
+        <div><b id="rScore">0</b><small>score</small></div>
+        <div><b id="rOrbs">0</b><small>aura</small></div>
+      </div>
+      <p class="best" id="rBest"></p>
+      <div class="btn-row">
+        <button id="shareBtn" class="big-btn">SHARE 📲</button>
+        <button id="waBtn" class="big-btn green">WHATSAPP</button>
+      </div>
+      <button id="againBtn" class="big-btn alt">PHIR SE BHAAGO</button>
+    </div>
+  </div>
+
+  <div id="toast" class="hidden"></div>
+  <footer id="disclaimer">Fan-made parody game. Not affiliated with any TV show, channel, or actor. All characters are fictional.</footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
